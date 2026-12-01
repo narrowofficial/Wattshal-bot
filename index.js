@@ -47,6 +47,10 @@ const CATALOG = {
   ]
 };
 
+app.get("/", (req, res) => {
+  res.status(200).send("Narrow Group WhatsApp Bot Server is running.");
+});
+
 app.get("/webhook", (req, res) => {
   const mode = req.query["hub.mode"];
   const token = req.query["hub.verify_token"];
